@@ -1,0 +1,14 @@
+.login-page {
+    /* Soft background pattern for login */
+    background-image: radial-gradient(var(--color-border) 1px, transparent 1px);
+    background-size: 24px 24px;
+}
+
+.input-wrapper {
+    transition: box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.input-wrapper:focus-within {
+    box-shadow: 0 0 0 3px rgba(164, 90, 65, 0.15);
+    /* primary color tint */
+}
